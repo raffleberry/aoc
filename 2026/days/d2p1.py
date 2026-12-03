@@ -1,5 +1,4 @@
 from collections import defaultdict
-from curses import nonl
 import sys
 
 def solve():
